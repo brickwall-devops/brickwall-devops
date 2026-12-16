@@ -1,18 +1,21 @@
-# brickwall-devops
+![brickwall-devops — Linux, automation and infrastructure as code](assets/banner.png)
 
-**DevOps · Automation with Ansible and Python · Infrastructure as Code**
+## Hi, I'm Ricardo 👋
 
-## Technical skills
+I'm a DevOps engineer who likes a quiet second run. When I run an Ansible playbook twice, the line I want to see is `changed=0`.
 
-- Automate Linux server configuration with **Ansible** and track changes with **Git**.
-- Write **Python** scripts and connect tasks into automated workflows with **n8n**.
-- Provision infrastructure with **Terraform** and maintain **CI/CD** pipelines.
-- Package applications with **Docker** and deploy them to **Kubernetes**.
+I turn manual Linux tasks into reusable **Ansible** roles, write **Python** tools for the steps in between, and use **n8n** to connect workflows. I manage infrastructure with **Terraform** and **Git**, then use **CI/CD** pipelines to ship containers with **Docker** and **Kubernetes**.
 
-## Planned projects
+## On the workbench
 
-| Project | Goal |
-| --- | --- |
-| ansible-linux-lab | Configure a web server from scratch using Ansible roles and verify that a second run makes no changes. |
-| python-healthcheck | Build a command-line tool that checks the status and response time of multiple HTTP services and generates a JSON report. |
-| devops-delivery-lab | Build a CI/CD pipeline that tests the Python health check tool, packages it as a Docker image, and deploys it as a Kubernetes CronJob. |
+Three planned projects, from a fresh server to a scheduled health check.
+
+| Project | What I want to test |
+| :--- | :--- |
+| **01** · `ansible-linux-lab` | Can I configure a web server from scratch and rerun the playbook without changing a file? |
+| **02** · `python-healthcheck` | Can a single command check several HTTP services and report status codes and response times as JSON? |
+| **03** · `devops-delivery-lab` | Can a pipeline test the checker, build its image and deploy it as a Kubernetes CronJob? |
+
+---
+
+<a href="https://github.com/brickwall-devops?tab=repositories"><img src="assets/repos.png" height="40" alt="Repositories"></a> &nbsp; <a href="https://github.com/brickwall-devops?achievement=pull-shark&amp;tab=achievements"><img src="assets/pull-shark.png" height="40" alt="GitHub achievement — Pull Shark"></a>\n
