@@ -1,14 +1,18 @@
-## Hola, soy brickwall-devops 👋
+# brickwall-devops
 
-Trabajo como **DevOps Engineer en DXC Technology Luxembourg**. Antes pasé casi dos años en Experis IT Luxembourg. Mi día a día gira en torno a **Ansible** y la automatización de infraestructura Linux.
+**DevOps · Automatización con Ansible y Python · Infraestructura como código**
 
-### ⚙️ Qué automatizo
+## Qué sé hacer
 
-- **Ansible y Linux** · Convierto procedimientos manuales de administración de sistemas en playbooks que puedo versionar en Git, revisar y ejecutar de forma consistente en distintos entornos.
-- **Python y n8n** · Escribo scripts y conecto tareas en flujos de trabajo cuando un playbook por sí solo se queda corto.
-- **Terraform** · Defino la infraestructura como código para poder revisar los cambios antes de aprovisionar recursos.
-- **CI/CD, Docker y Kubernetes** · Diseño y mantengo pipelines de integración y entrega continua y trabajo con aplicaciones en contenedores.
+- Automatizar la configuración de servidores Linux con **Ansible** y gestionar los cambios con **Git**.
+- Escribir scripts en **Python** y conectar tareas en flujos de trabajo con **n8n**.
+- Aprovisionar infraestructura con **Terraform** y mantener pipelines de **CI/CD**.
+- Empaquetar aplicaciones con **Docker** y desplegarlas en **Kubernetes**.
 
-### 🧑‍💻 Del desarrollo a DevOps
+## Proyectos previstos
 
-Vengo del desarrollo de software con **Java, Spring y SQL**. De esa etapa conservo una forma de trabajar que aplico también a la infraestructura. Versiono los cambios, los reviso y los pruebo antes de desplegarlos.
+| Proyecto | Objetivo |
+| --- | --- |
+| ansible-linux-lab | Configurar un servidor web desde cero con roles de Ansible y comprobar que una segunda ejecución no aplica cambios. |
+| python-healthcheck | Crear una herramienta de línea de comandos que compruebe el estado y el tiempo de respuesta de varios servicios HTTP y genere un informe JSON. |
+| devops-delivery-lab | Montar un pipeline que ejecute las pruebas de la herramienta en Python, construya una imagen Docker y la despliegue como tarea programada en Kubernetes. |
