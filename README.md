@@ -1,18 +1,18 @@
 # brickwall-devops
 
-**DevOps · Automatización con Ansible y Python · Infraestructura como código**
+**DevOps · Automation with Ansible and Python · Infrastructure as Code**
 
-## Qué sé hacer
+## Technical skills
 
-- Automatizar la configuración de servidores Linux con **Ansible** y gestionar los cambios con **Git**.
-- Escribir scripts en **Python** y conectar tareas en flujos de trabajo con **n8n**.
-- Aprovisionar infraestructura con **Terraform** y mantener pipelines de **CI/CD**.
-- Empaquetar aplicaciones con **Docker** y desplegarlas en **Kubernetes**.
+- Automate Linux server configuration with **Ansible** and track changes with **Git**.
+- Write **Python** scripts and connect tasks into automated workflows with **n8n**.
+- Provision infrastructure with **Terraform** and maintain **CI/CD** pipelines.
+- Package applications with **Docker** and deploy them to **Kubernetes**.
 
-## Proyectos previstos
+## Planned projects
 
-| Proyecto | Objetivo |
+| Project | Goal |
 | --- | --- |
-| ansible-linux-lab | Configurar un servidor web desde cero con roles de Ansible y comprobar que una segunda ejecución no aplica cambios. |
-| python-healthcheck | Crear una herramienta de línea de comandos que compruebe el estado y el tiempo de respuesta de varios servicios HTTP y genere un informe JSON. |
-| devops-delivery-lab | Montar un pipeline que ejecute las pruebas de la herramienta en Python, construya una imagen Docker y la despliegue como tarea programada en Kubernetes. |
+| ansible-linux-lab | Configure a web server from scratch using Ansible roles and verify that a second run makes no changes. |
+| python-healthcheck | Build a command-line tool that checks the status and response time of multiple HTTP services and generates a JSON report. |
+| devops-delivery-lab | Build a CI/CD pipeline that tests the Python health check tool, packages it as a Docker image, and deploys it as a Kubernetes CronJob. |
