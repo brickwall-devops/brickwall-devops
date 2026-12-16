@@ -1,17 +1,21 @@
 ## Hola, soy Praynok 👋
 
-Me estoy especializando en **ciberseguridad**, con foco en **gestión de identidades y accesos (IAM)** y **gestión de accesos privilegiados (PAM)**.
+Me estoy especializando en **DevOps**, con foco en la gestión de configuraciones con **Ansible** y la automatización de tareas con **Python**.
 
-### 🔐 En qué trabajo
+Me gusta partir de una tarea manual y convertirla en un proceso que pueda repetir, probar y compartir. Mi objetivo es poder reconstruir un entorno Linux desde un repositorio de Git.
 
-- **iam-pam-lab**: laboratorio propio de IAM y PAM desde cero, con teoría, prácticas con Docker (OpenLDAP, Keycloak con OIDC y MFA, credenciales just-in-time con HashiCorp Vault), scripts de auditoría de accesos y plantillas de políticas. *(En desarrollo)*
+### ⚙️ En qué me estoy formando
 
-### 🧰 Tecnologías y conceptos
+- **Ansible** · Organizar inventarios, escribir roles reutilizables y configurar servicios sin introducir cambios innecesarios al volver a ejecutar un playbook.
+- **Python** · Crear herramientas de línea de comandos para consultar APIs, procesar registros y generar informes sobre el estado de los servicios.
+- **Docker y Docker Compose** · Definir entornos locales para probar cómo funcionan juntos varios servicios.
+- **CI/CD con GitHub Actions** · Automatizar la validación de playbooks y las pruebas de scripts en cada solicitud de cambios.
 
-`Active Directory` · `LDAP` · `Kerberos` · `SAML` · `OAuth 2.0 / OIDC` · `MFA / FIDO2` · `Keycloak` · `HashiCorp Vault` · `Modelo de niveles (tiering)` · `RBAC / ABAC` · `Zero Trust`
+### 🧰 Herramientas y tecnologías
 
-`Python` · `PowerShell` · `Docker` · `Linux` · `Git`
-
-### 📚 Marcos de referencia
-
-NIST SP 800-63 · NIST SP 800-207 · ISO/IEC 27001 · CIS Controls v8 · ENS
+| Área | Tecnologías |
+| --- | --- |
+| Sistemas y scripting | Linux · Bash · Python · PowerShell |
+| Gestión de configuraciones | Ansible · YAML · Jinja2 |
+| Contenedores | Docker · Docker Compose |
+| Control de versiones e integración continua | Git · GitHub Actions |
